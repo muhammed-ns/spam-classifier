@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Message Classifier</title>
+    <!-- Google Fonts: Outfit for a modern, techy look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Spam Message Classifier</h1>
+
+            <div class="input-group" style="margin-bottom: 1rem; display: flex; gap: 1.5rem; justify-content: center;">
+                <label
+                    style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text-primary);">
+                    <input type="radio" name="msgType" value="SMS" checked
+                        style="accent-color: var(--accent-primary); transform: scale(1.2);"> SMS
+                </label>
+                <label
+                    style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text-primary);">
+                    <input type="radio" name="msgType" value="Email"
+                        style="accent-color: var(--accent-secondary); transform: scale(1.2);"> Email
+                </label>
+            </div>
+
+            <div class="input-group">
+                <label for="messageInput">Analyze Message</label>
+                <textarea id="messageInput" placeholder="Paste email or SMS content here..."></textarea>
+            </div>
+
+            <div class="actions">
+                <button class="btn">Check for Spam</button>
+            </div>
+
+            <!-- Example Output Section (Simulated for UI check) -->
+            <div id="resultArea" class="result-container">
+                <!-- Content injected via JS would go here -->
+            </div>
+
+            <!-- Helper text for user since no logic yet -->
+            <div class="footer">
+                <p>AI-Powered Security System</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
